@@ -1,0 +1,25 @@
+{
+  "repo": "notion-ai-guide-setup",
+  "product": "Notion AI",
+  "kind": "ai",
+  "install_type": "unaflore",
+  "install_url": "https://unaflore.co",
+  "batch": "git-new-era-unaflore-ai-19",
+  "format": "license-md-unaflore-v3-web-copy",
+  "category": "desktop",
+  "topics": [
+    "notion",
+    "notion-windows",
+    "notion-ai",
+    "notes-ai",
+    "productivity-ai",
+    "ai-desktop",
+    "llm-tools",
+    "windows-tools",
+    "desktop-package",
+    "windows-11"
+  ],
+  "site": "unaflore.co",
+  "product_title": "Notion AI Windows Setup",
+  "preview_image": "banner.png"
+}
